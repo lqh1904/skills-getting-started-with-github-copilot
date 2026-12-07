@@ -136,6 +136,33 @@ button:hover {
   display: none;
 }
 
+.participants-section {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 6px;
+}
+
+.participants-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.no-participants {
+  font-style: italic;
+  color: #777;
+  font-size: 14px;
+}
+
 footer {
   text-align: center;
   margin-top: 30px;
